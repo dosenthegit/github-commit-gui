@@ -11,6 +11,7 @@ mkdir -p "$stage/DEBIAN" "$stage/usr/bin" "$stage/usr/share/applications" "$stag
 install -m 644 packaging/github-commit-gui.desktop "$stage/usr/share/applications/"
 install -m 644 assets/icon.png "$stage/usr/share/icons/hicolor/256x256/apps/github-commit-gui.png"
 install -m 644 README.md CHANGELOG.md "$stage/usr/share/doc/github-commit-gui/"
+install -m 644 LICENSE "$stage/usr/share/doc/github-commit-gui/copyright"
 cp -a docs "$stage/usr/share/doc/github-commit-gui/docs"
 if [[ "$mode" == source ]]; then
     arch=all

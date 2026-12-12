@@ -8,3 +8,4 @@
 - Connect to GitHub or private Git servers over HTTPS or SSH using configured Git credentials or SSH keys.
 - Use Dark, Light or Midnight themes, automatic local refresh, repository history and optional safety checks.
 - Install on Windows or Linux, or run the application from source.
+- Distributed under the MIT License; copyright holder: dosenthegit.
